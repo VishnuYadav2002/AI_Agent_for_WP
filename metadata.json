@@ -1,0 +1,6 @@
+{
+  "name": "KovaLine — Multi-Tenant WhatsApp AI Agent SaaS",
+  "description": "Multi-tenant SaaS platform to deploy, train, and manage automated WhatsApp Business AI agents with tenant-isolated RAG, structured tool calling, voice transcription, live inbox human takeover, and usage billing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
